@@ -4,3 +4,4 @@
 - [SolidWorks](https://www.solidworks.com/) - Installs 1000 different services, is generally slow and just terrible. Love it
 - [Nuke](https://www.foundry.com/products/nuke-family/nuke) - Probably great. Hate it
 - [Windows 11](https://www.microsoft.com/sv-se/software-download/windows11) - How can software get worse with every update?
+- [Splice Instrument](https://splice.com/instrument) - fuck you
