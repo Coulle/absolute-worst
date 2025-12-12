@@ -9,3 +9,5 @@
 - [Microsoft Edge](https://www.microsoft.com/edge) - Starting to see a pattern
 - [MSI Center](https://www.msi.com/Landing/MSI-Center) - Taiwanese spyware
 - [macOS Tahoe](https://www.apple.com/se/os/macos/) - Ta hoe
+- [Notion](https://www.notion.com/) - Didn't think it was possible to create a note app that lags and deletes your notes and also spies on your notes
+- [Broadcom website](https://www.broadcom.com/) - Thanks for providing a great service
