@@ -7,3 +7,4 @@
 - [Splice Instrument](https://splice.com/instrument) - fuck you
 - [Microsoft Word](https://www.microsoft.com/microsoft-365/word) - micro soft word
 - [Microsoft Edge](https://www.microsoft.com/edge) - starting to see a pattern
+- [MSI Center](https://www.msi.com/Landing/MSI-Center)
