@@ -6,3 +6,4 @@
 - [Windows 11](https://www.microsoft.com/software-download/windows11) - How can software get worse with every update?
 - [Splice Instrument](https://splice.com/instrument) - fuck you
 - [Microsoft Word](https://www.microsoft.com/microsoft-365/word) - micro soft word
+- [Microsoft Edge](https://www.microsoft.com/edge) - starting to see a pattern
