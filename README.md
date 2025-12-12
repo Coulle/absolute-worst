@@ -7,4 +7,5 @@
 - [Splice Instrument](https://splice.com/instrument) - fuck you
 - [Microsoft Word](https://www.microsoft.com/microsoft-365/word) - micro soft word
 - [Microsoft Edge](https://www.microsoft.com/edge) - starting to see a pattern
-- [MSI Center](https://www.msi.com/Landing/MSI-Center)
+- [MSI Center](https://www.msi.com/Landing/MSI-Center) - Taiwanese spyware
+- [macOS Tahoe](https://www.apple.com/se/os/macos/) - ta hoe
