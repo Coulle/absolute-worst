@@ -1,4 +1,4 @@
-# awesome-worst
+# absolute-worst
 Good Website: [Worst Software Ever](https://worstsoftwareever.com/worstsoftwarelist)
 
 ### unsorted
