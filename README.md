@@ -13,3 +13,4 @@ Good Website: [Worst Software Ever](https://worstsoftwareever.com/worstsoftwarel
 - [Notion](https://www.notion.com/) - Didn't think it was possible to create a note app that lags and deletes your notes and also spies on your notes
 - [Broadcom](https://www.broadcom.com/) - Thanks for providing a great service
 - [Canva](https://www.canva.com/) - Would rather end it all before using it again
+- [Ableton](https://www.ableton.com/) - It's like using a daw on a printed out paper, no feedback
